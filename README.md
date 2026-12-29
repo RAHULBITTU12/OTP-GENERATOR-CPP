@@ -57,3 +57,7 @@ is not intended for production-level authentication.
 ## Developer
 Rahul Agrawal
 
+
+## Project Output
+
+![OTP Generator Output](output.png)
