@@ -1,44 +1,59 @@
 
-
-# OTP Generator and Verification System Using C++
+# OTP Generator and Authentication System Using C++
 
 ## Project Overview
-A console-based OTP generation and verification system
-developed using C++. This project demonstrates basic
-authentication and cybersecurity concepts.
+A menu-driven OTP authentication system developed using
+C++ to demonstrate basic authentication and cybersecurity
+concepts.
 
 ## Features
 - Random 6-digit OTP generation
 - OTP verification
-- Time-based OTP expiration
-- Limited verification attempts
-- User-friendly console interface
+- 30-second OTP expiration
+- Maximum 3 verification attempts per OTP
+- Resend and regenerate OTP
+- Prevention of OTP reuse after verification
+- Access Granted and Access Denied messages
+- Menu-driven console interface
 
 ## Technologies Used
 - C++
-- Random Library
-- Chrono Library
+- iostream Library
+- random Library
+- chrono Library
+
+## Programming Concepts Used
 - Functions
-- Loops
-- Conditional Statements
+- Switch-case statements
+- While loop
+- Do-while loop
+- Conditional statements
+- Boolean variables
+- Random number generation
+- Time-based validation
 
 ## How to Run
 
-1. Download the source code.
-2. Open the project in VS Code.
-3. Compile the program:
+Compile the program:
 
-   g++ otp_generator.cpp -o otp_generator
+    g++ otp_generator.cpp -o otp_generator
 
-4. Run the program on Windows:
+Run the program on Windows:
 
-   .\otp_generator.exe
+    .\otp_generator.exe
 
 ## Learning Outcomes
+- Understanding OTP-based authentication
 - Random number generation
 - Time-based validation
-- Basic authentication concepts
-- C++ programming and logical thinking
+- Logical thinking and problem-solving
+- Menu-driven application development
+
+## Limitations
+This is an educational console-based project.
+It does not provide SMS or email integration and
+is not intended for production-level authentication.
 
 ## Developer
 Rahul Agrawal
+
