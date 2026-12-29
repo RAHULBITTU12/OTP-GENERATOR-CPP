@@ -60,4 +60,8 @@ Rahul Agrawal
 
 ## Project Output
 
-![OTP Generator Output](output.png)
+
+## Project Output
+
+![OTP Generator Output](output.png.png)
+
